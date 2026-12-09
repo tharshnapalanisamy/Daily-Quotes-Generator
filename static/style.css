@@ -1,0 +1,112 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    color: white;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+main {
+    width: 90%;
+    max-width: 750px;
+    margin: auto;
+}
+
+.quote-card,
+.history-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.quote-card {
+    text-align: center;
+}
+
+.quote-card h2,
+.history-section h2 {
+    margin-bottom: 25px;
+    color: #5b4bb7;
+}
+
+.quote-content {
+    background: #f4f2ff;
+    padding: 30px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+#quote {
+    font-size: 21px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+#author {
+    margin-top: 20px;
+    color: #764ba2;
+}
+
+button {
+    background: #6254c5;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #4839a5;
+}
+
+.history-btn {
+    margin-bottom: 20px;
+}
+
+.history-item {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    line-height: 1.6;
+}
+
+.history-item strong {
+    color: #6254c5;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+@media(max-width: 600px) {
+    #quote {
+        font-size: 18px;
+    }
+
+    .quote-card,
+    .history-section {
+        padding: 20px;
+    }
+}
